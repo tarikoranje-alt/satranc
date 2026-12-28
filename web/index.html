@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satranç</title>
+<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="ozel.css">
+</head>
+<body>
+<div id="uygulama">
+  <main id="sol">
+    <div class="oyuncu" id="ustKart"></div>
+    <div id="tahtaKap">
+      <div id="cubuk" hidden><div id="cubukBeyaz"></div><span id="cubukYazi"></span></div>
+      <div id="tahta">
+        <div id="kareler"></div>
+        <svg id="oklar" viewBox="0 0 8 8" preserveAspectRatio="none"></svg>
+        <div id="taslar"></div>
+        <div id="terfi" hidden></div>
+        <div id="bakisUyari" hidden>Eski bir hamleye bakıyorsun · <button id="simdiyeDon">Şimdiye dön ▸</button></div>
+      </div>
+    </div>
+    <div class="oyuncu" id="altKart"></div>
+  </main>
+  <aside id="panel">
+    <header>
+      <h1>Satranç</h1>
+      <span id="seviyeEtiket"></span>
+      <button id="ozelGec" title="Kendi taşların ve dizilimlerinle oyna">Özel satranç ▸</button>
+    </header>
+    <div id="durumSatiri"></div>
+    <div id="hamleListesi"></div>
+    <div id="gezinme">
+      <button data-git="bas" title="Başa (Home)">⏮</button>
+      <button data-git="geri" title="Önceki (←)">◀</button>
+      <button data-git="ileri" title="Sonraki (→)">▶</button>
+      <button data-git="son" title="Sona (End)">⏭</button>
+    </div>
+    <div id="butonlar">
+      <button id="bGeri" title="Ctrl+Z"><b>↶</b>Geri al</button>
+      <button id="bIpucu" title="H"><b>💡</b>İpucu</button>
+      <button id="bCevir" title="F"><b>⇅</b>Çevir</button>
+      <button id="bTeslim"><b>⚑</b>Teslim ol</button>
+      <button id="bYeni" class="ana" title="N"><b>＋</b>Yeni oyun</button>
+    </div>
+    <div id="ayarlar">
+      <label><input type="checkbox" id="aSes"> Ses</label>
+      <label><input type="checkbox" id="aCubuk"> Değerlendirme çubuğu</label>
+      <label><input type="checkbox" id="aNokta"> Gidebileceği kareleri göster</label>
+    </div>
+    <footer>Rakip: <b>Stockfish 17.1</b> · açık kaynak satranç motoru, bu bilgisayarda çalışır</footer>
+  </aside>
+</div>
+<div id="modal" hidden><div id="modalKutu"></div></div>
+<script src="kurallar.js"></script>
+<script src="uygulama.js"></script>
+<div id="ozel" hidden></div>
+<script src="ozel.js"></script>
+</body>
+</html>
