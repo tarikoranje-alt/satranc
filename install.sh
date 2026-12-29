@@ -5,7 +5,8 @@ D=$(cd "$(dirname "$0")" && pwd)
 APPS=~/.local/share/applications
 ICONS=~/.local/share/icons/hicolor/scalable/apps
 mkdir -p "$APPS" "$ICONS" ~/.local/bin
-chmod +x "$D/satranc.py" "$D/motor/stockfish"
+"$D/motor-derle.sh"   # motorlar yoksa derler
+chmod +x "$D/satranc.py"
 cp "$D/icon.svg" "$ICONS/dev.tarik.Satranc.svg"
 ln -sf "$D/satranc.py" ~/.local/bin/satranc
 cat > "$APPS/dev.tarik.Satranc.desktop" <<E
